@@ -1,3 +1,6 @@
+// Finding reverse elements in array
+// Time Complexity : O(n)
+// Space Complexity : O(n)
 #include<iostream>
 using namespace std;
 
@@ -22,5 +25,7 @@ int main(){
     for(int i=0;i<n;i++){
         cout<<brr[i]<<" ";
     }
+
+
 
 }
